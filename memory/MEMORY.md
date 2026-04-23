@@ -1,0 +1,7 @@
+- [Navy–Light Rhythm](feedback_hierarchy_navylight_rhythm.md) — Striedanie tmavých/svetlých sekcií buduje čitateľský rytmus a znižuje vizuálnu únavu
+- [Severity Encoding](feedback_severity_encoding_badges.md) — Farebné bars + text badges namiesto semaforov — efektívnejšie skenovanie, žiadna "zelená = OK" ilúzia
+- [Metric Cards Border Encoding](feedback_metric_cards_border_encoding.md) — Border-left farba enkóduje status bez textu, číslo je skenovateľné
+- [Flip Card Interaction](feedback_flip_card_interaction.md) — Flip card pre pricing/payment namiesto modálov — znižuje vizuálny chaos
+- [Locked Sections · Progressive Disclosure](feedback_locked_sections_progressive_disclosure.md) — FOMO bez popup modálov: klient vidí štruktúru, nie obsah, smooth scroll k CTA
+- [Copy-to-Clipboard IBAN](feedback_copy_to_clipboard_iban.md) — Tlačidlo namiesto "vyber a kopíruj" — mikro-feedback, menej chýb
+- [UX Components Catalogue](reference_audit_ux_components_catalogue.md) — Katalóg UX rozhodnutí naprieč 3 audit stránkami s CSS špecifikáciami
